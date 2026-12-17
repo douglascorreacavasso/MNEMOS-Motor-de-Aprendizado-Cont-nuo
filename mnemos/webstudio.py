@@ -3,7 +3,7 @@ import argparse, json, secrets, webbrowser, importlib.util, uuid
 from pathlib import Path
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from urllib.parse import urlsplit
-from .quarantine import ReviewedEngine as ContinuousEngine
+from .validated import ValidatedEngine as ContinuousEngine
 from .demo import seed
 from .core import identifier
 WEB=Path(__file__).parent/'web'
@@ -50,6 +50,7 @@ def server(engine,port=0):
                 elif a=='predict': result=engine.predict(*scope,d['x'])
                 elif a=='observe': result=engine.observe(*scope,d['x'],d['y'],uuid.uuid4().hex)
                 elif a=='grant': result=engine.grant(project,d['destination'],task,schema,d['allow'])
+                elif a=='transfer_validate': result=engine.validate_transfer(project,d['destination'],task,schema,d.get('backend','sgd-reference'),d.get('commit',False))
                 elif a=='transfer': result={'transferidos':engine.transfer(project,d['destination'],task,schema)}
                 elif a=='rollback': engine.rollback(*scope,d['version']); result={'restaurado':d['version']}
                 elif a=='backup': result={'backup':engine.backup(engine.path.parent/'backups'/f'{uuid.uuid4().hex}.sqlite')}

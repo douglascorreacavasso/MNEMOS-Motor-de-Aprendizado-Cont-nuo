@@ -1,4 +1,4 @@
-# MNEMOS — Motor de Aprendizado Contínuo | 0.5.0
+# MNEMOS — Motor de Aprendizado Contínuo | 0.6.0
 
 Infraestrutura local experimental de aprendizado incremental, memória, retenção e transferência de experiências para os programas do ecossistema.
 
@@ -16,6 +16,7 @@ O Studio usa servidor local 127.0.0.1, aberto no navegador; não é um serviço 
 
 ## Desenvolvimento
 - Núcleo SQLite, aprendizado incremental, retenção, snapshots, recuperação, auditoria, replay e transferência com passaportes.
+- V0.6: avaliação de transferência no receptor, previsão validada por passaporte, matriz CI com dependências opcionais. [Rodada 06](docs/RODADA-V6.md)
 - V0.5: quarentena manual, revisão explícita, recuperação normalizada.
 - Interface Studio com 14 bancadas no código, API local, ícone vetorial próprio e fluxograma. A versão remota ainda necessita teste completo em Windows e verificação gráfica; o ícone PNG/ICO e o Studio clássico do pacote local não foram sincronizados.
 - River e ADWIN não foram executados no ambiente local por falta da dependência. Os resultados de demonstração são sintéticos. Não é software de produção.
