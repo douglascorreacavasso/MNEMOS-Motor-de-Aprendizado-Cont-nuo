@@ -69,3 +69,25 @@ def test_sklearn_backend():
     for i in range(80):
         m.learn({'x':1. if i%2 else -1.},i%2)
     assert m.probability({'x':1.})>m.probability({'x':-1.})
+
+def test_positive_transfer_atomic_and_idempotent(tmp_path):
+    e=Engine(tmp_path/'positive.sqlite')
+    for scope in (S,D): e.register_passport(*scope,C)
+    # Recipient training labels deliberately conflict with the validation concept.
+    for i in range(20):
+        y=i%2
+        e.add(*D,{'x':(1+i/100)*(1 if y else -1)},1-y,event_id='base-'+str(i))
+        for split,offset in [('retention',2),('recent',3)]:
+            e.add(*D,{'x':(offset+i/100)*(1 if y else -1)},y,split=split,event_id=split+str(i))
+    for i in range(200):
+        y=i%2
+        e.add(*S,{'x':(1.3+i/1000)*(1 if y else -1)},y,share=True,event_id='src-'+str(i))
+    e.grant('SRC','DST','task','v1')
+    n=e.stats()['events']
+    p=e.validate_transfer('SRC','DST','task','v1')
+    assert p['accepted'] and p['imported']==0 and e.stats()['events']==n
+    r=e.validate_transfer('SRC','DST','task','v1',commit=True)
+    assert r['accepted'] and r['imported']==200 and not r['promoted']
+    assert e.stats()['events']==n+200
+    assert e.validate_transfer('SRC','DST','task','v1',commit=True)['imported']==0
+    assert e.predict(*D,{'x':1})['version'] is None

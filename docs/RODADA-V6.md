@@ -6,3 +6,6 @@
 - Previsões agora respeitam passaportes existentes.
 - Matriz de CI com Windows e Linux, dependências mínimas e opcionais River/scikit-learn, testes de ADWIN e regressões de transferência. Os resultados só são válidos após a conclusão da execução.
 - Próximos bloqueios: verificação de desempenho em dados reais, FAISS, Avalanche/Deep River, integração com programas, instalador Windows, revisão de segurança e licenças, evidências gráficas atuais, PTSA integral.
+
+## Distribuição Windows
+Workflow de compilação com PyInstaller e Inno Setup, geração de ICO a partir do SVG próprio, teste do executável e SHA-256 do instalador. Artefato de CI, não release pública. Ainda é necessário confirmar compilação, instalação limpa, atualização sobre versão existente, encerramento do servidor e interface gráfica no Windows. O banco permanece no diretório de dados do usuário.
