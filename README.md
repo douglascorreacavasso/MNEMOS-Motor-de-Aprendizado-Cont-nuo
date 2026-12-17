@@ -1,26 +1,24 @@
 # MNEMOS — Motor de Aprendizado Contínuo | 0.5.0
 
-Infraestrutura local experimental de aprendizado incremental, memória e retenção, para integrar os programas do ecossistema sem substituir suas memórias individuais.
+Infraestrutura local experimental de aprendizado incremental, memória, retenção e transferência de experiências para os programas do ecossistema.
 
 ![Ícone MNEMOS](assets/mnemos.svg)
 
-## Executar o núcleo publicado
+## Executar
 Python 3.10+. Na raiz:
-
 ```sh
 python -m pip install -e ".[test]"
 python -m mnemos --db ./demo.sqlite demo
-python -m mnemos --db ./demo.sqlite stats
+python -m mnemos --db ./demo.sqlite studio
 python -m pytest -q
 ```
-
-Motores opcionais: `python -m pip install -e ".[river,sklearn,test]"`. Não exige API de terceiros. O SDK usa `from mnemos import Engine`.
+O Studio usa servidor local 127.0.0.1, aberto no navegador; não é um serviço hospedado. No Windows pode-se executar ABRIR-MNEMOS.bat após instalar Python. O instalador EXE/MSI ainda não foi compilado. Motores opcionais: `python -m pip install -e ".[river,sklearn,test]"`.
 
 ## Desenvolvimento
 - Núcleo SQLite, aprendizado incremental, retenção, snapshots, recuperação, auditoria, replay e transferência com passaportes.
 - V0.5: quarentena manual, revisão explícita, recuperação normalizada.
-- O pacote local completo preserva 14 bancadas do Studio, API e instalador em preparação; a sincronização desses componentes gráficos neste repositório é uma etapa separada. O instalador ainda não foi compilado.
-- River e ADWIN não foram executados no ambiente local por falta da dependência. Os resultados de demonstração são sintéticos.
+- Interface Studio com 14 bancadas no código, API local, ícone vetorial próprio e fluxograma. A versão remota ainda necessita teste completo em Windows e verificação gráfica; o ícone PNG/ICO e o Studio clássico do pacote local não foram sincronizados.
+- River e ADWIN não foram executados no ambiente local por falta da dependência. Os resultados de demonstração são sintéticos. Não é software de produção.
 
 ## Documentação
 - [Arquitetura](docs/ARQUITETURA.md)
@@ -32,4 +30,4 @@ Motores opcionais: `python -m pip install -e ".[river,sklearn,test]"`. Não exig
 - [Rodada 05](docs/RODADA-V5.md)
 - [Documentação consolidada](https://github.com/douglascorreacavasso/DOCUMENTA-O-BASE/tree/main/MNEMOS)
 
-Autor: Douglas Corrêa Cavasso. Protótipo experimental, não versão de produção. Licenciamento próprio e auditoria de dependências ainda a definir.
+Autor: Douglas Corrêa Cavasso. Licenciamento próprio e auditoria de dependências ainda a definir.
