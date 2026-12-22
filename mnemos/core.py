@@ -52,6 +52,12 @@ def learner(name):
     if name=='sgd-reference': return SGD()
     if name=='river': return River()
     if name=='sklearn-online': return SklearnOnline()
+    if name=='mlp-reference':
+        from .mlp_reference import MLPReference
+        return MLPReference()
+    if name=='mlp-dynamic-reference':
+        from .mlp_reference import DynamicMLPReference
+        return DynamicMLPReference()
     raise ValueError('Motor desconhecido')
 
 class Engine:
@@ -116,6 +122,11 @@ class Engine:
             a0,a1=self.score(m,old),self.score(m,new)
             accepted=a0>=max(.70,b0-.05) and a1>=max(.70,b1-.02) and (a1>b1 or a0>b0)
             metrics={'retention_before':b0,'recent_before':b1,'retention_after':a0,'recent_after':a1,'n_train':len(train),'n_retention':len(old),'n_recent':len(new),'validation_hash':digest([[r['id'] for r in z] for z in (old,new)]),'policy':'prototype-v1'}
+            if backend in ('mlp-reference','mlp-dynamic-reference'):
+                metrics['validation_passed']=bool(accepted)
+                metrics['experimental_only']=True
+                if backend=='mlp-dynamic-reference': metrics['capacity']={'initial':8,'final':m.n,'maximum':m.max_hidden,'growth':m.growth}
+                accepted=False # project-specific comparison and approval are still required
             vid=uuid.uuid4().hex; ids=[r['id'] for r in train]
             c.execute('INSERT INTO versions VALUES(?,?,?,?,?,?,?,?,?)',(vid,*scope,backend,dump(ids),dump(metrics),int(accepted),now()))
             if accepted: c.execute('INSERT OR REPLACE INTO active VALUES(?,?,?,?)',(*scope,vid))
