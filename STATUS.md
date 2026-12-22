@@ -19,7 +19,7 @@ Schema enxuto adota mais rápido e evolui sem quebrar clientes.
 <!-- EXECUCAO-2026-12-21 -->
 ## Execução 21/12/2026
 
-- Achado: dos eventos mínimos só 'origem' aparece no código; decisão, confiança e data ainda não. Não alterado (schema do grafo central).
+- Auditado (corrigido 22/12): já coberto, só que em inglês — `source` (origem), `created` (data), quarentena com `state`/`reviewed`/`decision_note` (decisão) e `metrics` das versões (confiança). Nenhum código alterado.
 
 ---
 Plano mestre: `DOCUMENTA-O-BASE/PLANO-MELHORIAS-2026-12.md`
