@@ -1,0 +1,3365 @@
+{
+  "split": "holdout",
+  "protocol_sha256": "cd640e5f3c1a0e1f5607799ee01c495fa5195d552244d40f6cdc1fde4f79272a",
+  "config": {
+    "delta": 0.1,
+    "effect": 0.1
+  },
+  "baseline": {
+    "n": 180,
+    "detected": 84,
+    "positive_count": 90,
+    "negative_false_series": 10,
+    "pre_onset_series": 1,
+    "mean_penalized_delay": 83.58888888888889,
+    "family": {
+      "abrupt_strong": {
+        "n": 30,
+        "detected": 30,
+        "false": 0,
+        "pre": 0,
+        "mean_penalized_delay": 27.566666666666666
+      },
+      "abrupt_moderate": {
+        "n": 30,
+        "detected": 27,
+        "false": 0,
+        "pre": 0,
+        "mean_penalized_delay": 71.6
+      },
+      "gradual": {
+        "n": 30,
+        "detected": 27,
+        "false": 0,
+        "pre": 1,
+        "mean_penalized_delay": 151.6
+      },
+      "stable": {
+        "n": 30,
+        "detected": 0,
+        "false": 0,
+        "pre": 0,
+        "mean_penalized_delay": null
+      },
+      "pulse": {
+        "n": 30,
+        "detected": 0,
+        "false": 9,
+        "pre": 0,
+        "mean_penalized_delay": null
+      },
+      "improvement": {
+        "n": 30,
+        "detected": 0,
+        "false": 1,
+        "pre": 0,
+        "mean_penalized_delay": null
+      }
+    },
+    "rows": [
+      {
+        "family": "abrupt_strong",
+        "seed": 94000,
+        "detect": true,
+        "delay": 14,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 47
+      },
+      {
+        "family": "abrupt_strong",
+        "seed": 94001,
+        "detect": true,
+        "delay": 38,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 47
+      },
+      {
+        "family": "abrupt_strong",
+        "seed": 94002,
+        "detect": true,
+        "delay": 32,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 48
+      },
+      {
+        "family": "abrupt_strong",
+        "seed": 94003,
+        "detect": true,
+        "delay": 29,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 58
+      },
+      {
+        "family": "abrupt_strong",
+        "seed": 94004,
+        "detect": true,
+        "delay": 33,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 41
+      },
+      {
+        "family": "abrupt_strong",
+        "seed": 94005,
+        "detect": true,
+        "delay": 21,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 40
+      },
+      {
+        "family": "abrupt_strong",
+        "seed": 94006,
+        "detect": true,
+        "delay": 21,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 52
+      },
+      {
+        "family": "abrupt_strong",
+        "seed": 94007,
+        "detect": true,
+        "delay": 26,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 47
+      },
+      {
+        "family": "abrupt_strong",
+        "seed": 94008,
+        "detect": true,
+        "delay": 35,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 36
+      },
+      {
+        "family": "abrupt_strong",
+        "seed": 94009,
+        "detect": true,
+        "delay": 31,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 49
+      },
+      {
+        "family": "abrupt_strong",
+        "seed": 94010,
+        "detect": true,
+        "delay": 30,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 34
+      },
+      {
+        "family": "abrupt_strong",
+        "seed": 94011,
+        "detect": true,
+        "delay": 33,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 40
+      },
+      {
+        "family": "abrupt_strong",
+        "seed": 94012,
+        "detect": true,
+        "delay": 18,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 54
+      },
+      {
+        "family": "abrupt_strong",
+        "seed": 94013,
+        "detect": true,
+        "delay": 26,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 43
+      },
+      {
+        "family": "abrupt_strong",
+        "seed": 94014,
+        "detect": true,
+        "delay": 17,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 51
+      },
+      {
+        "family": "abrupt_strong",
+        "seed": 94015,
+        "detect": true,
+        "delay": 42,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 32
+      },
+      {
+        "family": "abrupt_strong",
+        "seed": 94016,
+        "detect": true,
+        "delay": 15,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 48
+      },
+      {
+        "family": "abrupt_strong",
+        "seed": 94017,
+        "detect": true,
+        "delay": 28,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 44
+      },
+      {
+        "family": "abrupt_strong",
+        "seed": 94018,
+        "detect": true,
+        "delay": 29,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 57
+      },
+      {
+        "family": "abrupt_strong",
+        "seed": 94019,
+        "detect": true,
+        "delay": 33,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 51
+      },
+      {
+        "family": "abrupt_strong",
+        "seed": 94020,
+        "detect": true,
+        "delay": 33,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 30
+      },
+      {
+        "family": "abrupt_strong",
+        "seed": 94021,
+        "detect": true,
+        "delay": 26,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 53
+      },
+      {
+        "family": "abrupt_strong",
+        "seed": 94022,
+        "detect": true,
+        "delay": 26,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 38
+      },
+      {
+        "family": "abrupt_strong",
+        "seed": 94023,
+        "detect": true,
+        "delay": 21,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 47
+      },
+      {
+        "family": "abrupt_strong",
+        "seed": 94024,
+        "detect": true,
+        "delay": 26,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 48
+      },
+      {
+        "family": "abrupt_strong",
+        "seed": 94025,
+        "detect": true,
+        "delay": 24,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 33
+      },
+      {
+        "family": "abrupt_strong",
+        "seed": 94026,
+        "detect": true,
+        "delay": 40,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 17
+      },
+      {
+        "family": "abrupt_strong",
+        "seed": 94027,
+        "detect": true,
+        "delay": 29,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 60
+      },
+      {
+        "family": "abrupt_strong",
+        "seed": 94028,
+        "detect": true,
+        "delay": 29,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 38
+      },
+      {
+        "family": "abrupt_strong",
+        "seed": 94029,
+        "detect": true,
+        "delay": 22,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 38
+      },
+      {
+        "family": "abrupt_moderate",
+        "seed": 94000,
+        "detect": true,
+        "delay": 26,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 34
+      },
+      {
+        "family": "abrupt_moderate",
+        "seed": 94001,
+        "detect": true,
+        "delay": 126,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 8
+      },
+      {
+        "family": "abrupt_moderate",
+        "seed": 94002,
+        "detect": true,
+        "delay": 35,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 16
+      },
+      {
+        "family": "abrupt_moderate",
+        "seed": 94003,
+        "detect": true,
+        "delay": 42,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 16
+      },
+      {
+        "family": "abrupt_moderate",
+        "seed": 94004,
+        "detect": true,
+        "delay": 42,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 20
+      },
+      {
+        "family": "abrupt_moderate",
+        "seed": 94005,
+        "detect": true,
+        "delay": 79,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 6
+      },
+      {
+        "family": "abrupt_moderate",
+        "seed": 94006,
+        "detect": false,
+        "delay": 320,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "abrupt_moderate",
+        "seed": 94007,
+        "detect": true,
+        "delay": 56,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 3
+      },
+      {
+        "family": "abrupt_moderate",
+        "seed": 94008,
+        "detect": false,
+        "delay": 320,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "abrupt_moderate",
+        "seed": 94009,
+        "detect": true,
+        "delay": 43,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 4
+      },
+      {
+        "family": "abrupt_moderate",
+        "seed": 94010,
+        "detect": false,
+        "delay": 320,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "abrupt_moderate",
+        "seed": 94011,
+        "detect": true,
+        "delay": 28,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 22
+      },
+      {
+        "family": "abrupt_moderate",
+        "seed": 94012,
+        "detect": true,
+        "delay": 82,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 28
+      },
+      {
+        "family": "abrupt_moderate",
+        "seed": 94013,
+        "detect": true,
+        "delay": 48,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 17
+      },
+      {
+        "family": "abrupt_moderate",
+        "seed": 94014,
+        "detect": true,
+        "delay": 40,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 21
+      },
+      {
+        "family": "abrupt_moderate",
+        "seed": 94015,
+        "detect": true,
+        "delay": 33,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 45
+      },
+      {
+        "family": "abrupt_moderate",
+        "seed": 94016,
+        "detect": true,
+        "delay": 41,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 38
+      },
+      {
+        "family": "abrupt_moderate",
+        "seed": 94017,
+        "detect": true,
+        "delay": 29,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 28
+      },
+      {
+        "family": "abrupt_moderate",
+        "seed": 94018,
+        "detect": true,
+        "delay": 27,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 17
+      },
+      {
+        "family": "abrupt_moderate",
+        "seed": 94019,
+        "detect": true,
+        "delay": 34,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 25
+      },
+      {
+        "family": "abrupt_moderate",
+        "seed": 94020,
+        "detect": true,
+        "delay": 32,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 18
+      },
+      {
+        "family": "abrupt_moderate",
+        "seed": 94021,
+        "detect": true,
+        "delay": 43,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 37
+      },
+      {
+        "family": "abrupt_moderate",
+        "seed": 94022,
+        "detect": true,
+        "delay": 46,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 12
+      },
+      {
+        "family": "abrupt_moderate",
+        "seed": 94023,
+        "detect": true,
+        "delay": 27,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 31
+      },
+      {
+        "family": "abrupt_moderate",
+        "seed": 94024,
+        "detect": true,
+        "delay": 24,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 48
+      },
+      {
+        "family": "abrupt_moderate",
+        "seed": 94025,
+        "detect": true,
+        "delay": 36,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 11
+      },
+      {
+        "family": "abrupt_moderate",
+        "seed": 94026,
+        "detect": true,
+        "delay": 44,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 12
+      },
+      {
+        "family": "abrupt_moderate",
+        "seed": 94027,
+        "detect": true,
+        "delay": 37,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 36
+      },
+      {
+        "family": "abrupt_moderate",
+        "seed": 94028,
+        "detect": true,
+        "delay": 45,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 12
+      },
+      {
+        "family": "abrupt_moderate",
+        "seed": 94029,
+        "detect": true,
+        "delay": 43,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 38
+      },
+      {
+        "family": "gradual",
+        "seed": 94000,
+        "detect": true,
+        "delay": 98,
+        "pre": true,
+        "false": false,
+        "total_alert_samples": 29
+      },
+      {
+        "family": "gradual",
+        "seed": 94001,
+        "detect": true,
+        "delay": 133,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 21
+      },
+      {
+        "family": "gradual",
+        "seed": 94002,
+        "detect": true,
+        "delay": 58,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 21
+      },
+      {
+        "family": "gradual",
+        "seed": 94003,
+        "detect": true,
+        "delay": 57,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 24
+      },
+      {
+        "family": "gradual",
+        "seed": 94004,
+        "detect": true,
+        "delay": 110,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 6
+      },
+      {
+        "family": "gradual",
+        "seed": 94005,
+        "detect": true,
+        "delay": 157,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 15
+      },
+      {
+        "family": "gradual",
+        "seed": 94006,
+        "detect": false,
+        "delay": 320,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "gradual",
+        "seed": 94007,
+        "detect": true,
+        "delay": 143,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 12
+      },
+      {
+        "family": "gradual",
+        "seed": 94008,
+        "detect": true,
+        "delay": 247,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 12
+      },
+      {
+        "family": "gradual",
+        "seed": 94009,
+        "detect": true,
+        "delay": 128,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 8
+      },
+      {
+        "family": "gradual",
+        "seed": 94010,
+        "detect": true,
+        "delay": 160,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 5
+      },
+      {
+        "family": "gradual",
+        "seed": 94011,
+        "detect": true,
+        "delay": 232,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 4
+      },
+      {
+        "family": "gradual",
+        "seed": 94012,
+        "detect": true,
+        "delay": 170,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 13
+      },
+      {
+        "family": "gradual",
+        "seed": 94013,
+        "detect": true,
+        "delay": 181,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 21
+      },
+      {
+        "family": "gradual",
+        "seed": 94014,
+        "detect": true,
+        "delay": 69,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 6
+      },
+      {
+        "family": "gradual",
+        "seed": 94015,
+        "detect": true,
+        "delay": 94,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 12
+      },
+      {
+        "family": "gradual",
+        "seed": 94016,
+        "detect": false,
+        "delay": 320,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "gradual",
+        "seed": 94017,
+        "detect": true,
+        "delay": 99,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 3
+      },
+      {
+        "family": "gradual",
+        "seed": 94018,
+        "detect": true,
+        "delay": 89,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 38
+      },
+      {
+        "family": "gradual",
+        "seed": 94019,
+        "detect": false,
+        "delay": 320,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "gradual",
+        "seed": 94020,
+        "detect": true,
+        "delay": 106,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 20
+      },
+      {
+        "family": "gradual",
+        "seed": 94021,
+        "detect": true,
+        "delay": 124,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 21
+      },
+      {
+        "family": "gradual",
+        "seed": 94022,
+        "detect": true,
+        "delay": 190,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 23
+      },
+      {
+        "family": "gradual",
+        "seed": 94023,
+        "detect": true,
+        "delay": 87,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 18
+      },
+      {
+        "family": "gradual",
+        "seed": 94024,
+        "detect": true,
+        "delay": 199,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 1
+      },
+      {
+        "family": "gradual",
+        "seed": 94025,
+        "detect": true,
+        "delay": 112,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 41
+      },
+      {
+        "family": "gradual",
+        "seed": 94026,
+        "detect": true,
+        "delay": 191,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 12
+      },
+      {
+        "family": "gradual",
+        "seed": 94027,
+        "detect": true,
+        "delay": 137,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 29
+      },
+      {
+        "family": "gradual",
+        "seed": 94028,
+        "detect": true,
+        "delay": 152,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 30
+      },
+      {
+        "family": "gradual",
+        "seed": 94029,
+        "detect": true,
+        "delay": 65,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 16
+      },
+      {
+        "family": "stable",
+        "seed": 94000,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "stable",
+        "seed": 94001,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "stable",
+        "seed": 94002,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "stable",
+        "seed": 94003,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "stable",
+        "seed": 94004,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "stable",
+        "seed": 94005,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "stable",
+        "seed": 94006,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "stable",
+        "seed": 94007,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "stable",
+        "seed": 94008,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "stable",
+        "seed": 94009,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "stable",
+        "seed": 94010,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "stable",
+        "seed": 94011,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "stable",
+        "seed": 94012,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "stable",
+        "seed": 94013,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "stable",
+        "seed": 94014,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "stable",
+        "seed": 94015,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "stable",
+        "seed": 94016,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "stable",
+        "seed": 94017,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "stable",
+        "seed": 94018,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "stable",
+        "seed": 94019,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "stable",
+        "seed": 94020,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "stable",
+        "seed": 94021,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "stable",
+        "seed": 94022,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "stable",
+        "seed": 94023,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "stable",
+        "seed": 94024,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "stable",
+        "seed": 94025,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "stable",
+        "seed": 94026,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "stable",
+        "seed": 94027,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "stable",
+        "seed": 94028,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "stable",
+        "seed": 94029,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "pulse",
+        "seed": 94000,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": true,
+        "total_alert_samples": 1
+      },
+      {
+        "family": "pulse",
+        "seed": 94001,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "pulse",
+        "seed": 94002,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "pulse",
+        "seed": 94003,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "pulse",
+        "seed": 94004,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": true,
+        "total_alert_samples": 2
+      },
+      {
+        "family": "pulse",
+        "seed": 94005,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": true,
+        "total_alert_samples": 1
+      },
+      {
+        "family": "pulse",
+        "seed": 94006,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "pulse",
+        "seed": 94007,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "pulse",
+        "seed": 94008,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "pulse",
+        "seed": 94009,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "pulse",
+        "seed": 94010,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "pulse",
+        "seed": 94011,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "pulse",
+        "seed": 94012,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "pulse",
+        "seed": 94013,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "pulse",
+        "seed": 94014,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "pulse",
+        "seed": 94015,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "pulse",
+        "seed": 94016,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "pulse",
+        "seed": 94017,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": true,
+        "total_alert_samples": 7
+      },
+      {
+        "family": "pulse",
+        "seed": 94018,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": true,
+        "total_alert_samples": 10
+      },
+      {
+        "family": "pulse",
+        "seed": 94019,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "pulse",
+        "seed": 94020,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": true,
+        "total_alert_samples": 3
+      },
+      {
+        "family": "pulse",
+        "seed": 94021,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "pulse",
+        "seed": 94022,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "pulse",
+        "seed": 94023,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "pulse",
+        "seed": 94024,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "pulse",
+        "seed": 94025,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": true,
+        "total_alert_samples": 10
+      },
+      {
+        "family": "pulse",
+        "seed": 94026,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": true,
+        "total_alert_samples": 24
+      },
+      {
+        "family": "pulse",
+        "seed": 94027,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "pulse",
+        "seed": 94028,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "pulse",
+        "seed": 94029,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": true,
+        "total_alert_samples": 18
+      },
+      {
+        "family": "improvement",
+        "seed": 94000,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "improvement",
+        "seed": 94001,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "improvement",
+        "seed": 94002,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "improvement",
+        "seed": 94003,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "improvement",
+        "seed": 94004,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "improvement",
+        "seed": 94005,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "improvement",
+        "seed": 94006,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "improvement",
+        "seed": 94007,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "improvement",
+        "seed": 94008,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "improvement",
+        "seed": 94009,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "improvement",
+        "seed": 94010,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "improvement",
+        "seed": 94011,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": true,
+        "total_alert_samples": 4
+      },
+      {
+        "family": "improvement",
+        "seed": 94012,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "improvement",
+        "seed": 94013,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "improvement",
+        "seed": 94014,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "improvement",
+        "seed": 94015,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "improvement",
+        "seed": 94016,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "improvement",
+        "seed": 94017,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "improvement",
+        "seed": 94018,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "improvement",
+        "seed": 94019,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "improvement",
+        "seed": 94020,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "improvement",
+        "seed": 94021,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "improvement",
+        "seed": 94022,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "improvement",
+        "seed": 94023,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "improvement",
+        "seed": 94024,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "improvement",
+        "seed": 94025,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "improvement",
+        "seed": 94026,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "improvement",
+        "seed": 94027,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "improvement",
+        "seed": 94028,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "improvement",
+        "seed": 94029,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      }
+    ]
+  },
+  "candidate": {
+    "n": 180,
+    "detected": 90,
+    "positive_count": 90,
+    "negative_false_series": 9,
+    "pre_onset_series": 0,
+    "mean_penalized_delay": 64.6,
+    "family": {
+      "abrupt_strong": {
+        "n": 30,
+        "detected": 30,
+        "false": 0,
+        "pre": 0,
+        "mean_penalized_delay": 22.3
+      },
+      "abrupt_moderate": {
+        "n": 30,
+        "detected": 30,
+        "false": 0,
+        "pre": 0,
+        "mean_penalized_delay": 50.93333333333333
+      },
+      "gradual": {
+        "n": 30,
+        "detected": 30,
+        "false": 0,
+        "pre": 0,
+        "mean_penalized_delay": 120.56666666666666
+      },
+      "stable": {
+        "n": 30,
+        "detected": 0,
+        "false": 0,
+        "pre": 0,
+        "mean_penalized_delay": null
+      },
+      "pulse": {
+        "n": 30,
+        "detected": 0,
+        "false": 9,
+        "pre": 0,
+        "mean_penalized_delay": null
+      },
+      "improvement": {
+        "n": 30,
+        "detected": 0,
+        "false": 0,
+        "pre": 0,
+        "mean_penalized_delay": null
+      }
+    },
+    "rows": [
+      {
+        "family": "abrupt_strong",
+        "seed": 94000,
+        "detect": true,
+        "delay": 15,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 2
+      },
+      {
+        "family": "abrupt_strong",
+        "seed": 94001,
+        "detect": true,
+        "delay": 33,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 6
+      },
+      {
+        "family": "abrupt_strong",
+        "seed": 94002,
+        "detect": true,
+        "delay": 33,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 2
+      },
+      {
+        "family": "abrupt_strong",
+        "seed": 94003,
+        "detect": true,
+        "delay": 35,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 3
+      },
+      {
+        "family": "abrupt_strong",
+        "seed": 94004,
+        "detect": true,
+        "delay": 27,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 2
+      },
+      {
+        "family": "abrupt_strong",
+        "seed": 94005,
+        "detect": true,
+        "delay": 11,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 4
+      },
+      {
+        "family": "abrupt_strong",
+        "seed": 94006,
+        "detect": true,
+        "delay": 23,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 2
+      },
+      {
+        "family": "abrupt_strong",
+        "seed": 94007,
+        "detect": true,
+        "delay": 25,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 3
+      },
+      {
+        "family": "abrupt_strong",
+        "seed": 94008,
+        "detect": true,
+        "delay": 24,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 3
+      },
+      {
+        "family": "abrupt_strong",
+        "seed": 94009,
+        "detect": true,
+        "delay": 32,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 2
+      },
+      {
+        "family": "abrupt_strong",
+        "seed": 94010,
+        "detect": true,
+        "delay": 14,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 3
+      },
+      {
+        "family": "abrupt_strong",
+        "seed": 94011,
+        "detect": true,
+        "delay": 32,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 3
+      },
+      {
+        "family": "abrupt_strong",
+        "seed": 94012,
+        "detect": true,
+        "delay": 9,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 3
+      },
+      {
+        "family": "abrupt_strong",
+        "seed": 94013,
+        "detect": true,
+        "delay": 16,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 4
+      },
+      {
+        "family": "abrupt_strong",
+        "seed": 94014,
+        "detect": true,
+        "delay": 8,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 5
+      },
+      {
+        "family": "abrupt_strong",
+        "seed": 94015,
+        "detect": true,
+        "delay": 34,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 4
+      },
+      {
+        "family": "abrupt_strong",
+        "seed": 94016,
+        "detect": true,
+        "delay": 8,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 7
+      },
+      {
+        "family": "abrupt_strong",
+        "seed": 94017,
+        "detect": true,
+        "delay": 11,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 4
+      },
+      {
+        "family": "abrupt_strong",
+        "seed": 94018,
+        "detect": true,
+        "delay": 30,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 3
+      },
+      {
+        "family": "abrupt_strong",
+        "seed": 94019,
+        "detect": true,
+        "delay": 33,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 4
+      },
+      {
+        "family": "abrupt_strong",
+        "seed": 94020,
+        "detect": true,
+        "delay": 8,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 2
+      },
+      {
+        "family": "abrupt_strong",
+        "seed": 94021,
+        "detect": true,
+        "delay": 20,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 6
+      },
+      {
+        "family": "abrupt_strong",
+        "seed": 94022,
+        "detect": true,
+        "delay": 14,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 4
+      },
+      {
+        "family": "abrupt_strong",
+        "seed": 94023,
+        "detect": true,
+        "delay": 23,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 6
+      },
+      {
+        "family": "abrupt_strong",
+        "seed": 94024,
+        "detect": true,
+        "delay": 15,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 4
+      },
+      {
+        "family": "abrupt_strong",
+        "seed": 94025,
+        "detect": true,
+        "delay": 38,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 3
+      },
+      {
+        "family": "abrupt_strong",
+        "seed": 94026,
+        "detect": true,
+        "delay": 38,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 4
+      },
+      {
+        "family": "abrupt_strong",
+        "seed": 94027,
+        "detect": true,
+        "delay": 16,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 5
+      },
+      {
+        "family": "abrupt_strong",
+        "seed": 94028,
+        "detect": true,
+        "delay": 25,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 5
+      },
+      {
+        "family": "abrupt_strong",
+        "seed": 94029,
+        "detect": true,
+        "delay": 19,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 4
+      },
+      {
+        "family": "abrupt_moderate",
+        "seed": 94000,
+        "detect": true,
+        "delay": 34,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 2
+      },
+      {
+        "family": "abrupt_moderate",
+        "seed": 94001,
+        "detect": true,
+        "delay": 87,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 3
+      },
+      {
+        "family": "abrupt_moderate",
+        "seed": 94002,
+        "detect": true,
+        "delay": 44,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 3
+      },
+      {
+        "family": "abrupt_moderate",
+        "seed": 94003,
+        "detect": true,
+        "delay": 49,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 2
+      },
+      {
+        "family": "abrupt_moderate",
+        "seed": 94004,
+        "detect": true,
+        "delay": 49,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 2
+      },
+      {
+        "family": "abrupt_moderate",
+        "seed": 94005,
+        "detect": true,
+        "delay": 98,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 4
+      },
+      {
+        "family": "abrupt_moderate",
+        "seed": 94006,
+        "detect": true,
+        "delay": 81,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 1
+      },
+      {
+        "family": "abrupt_moderate",
+        "seed": 94007,
+        "detect": true,
+        "delay": 53,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 2
+      },
+      {
+        "family": "abrupt_moderate",
+        "seed": 94008,
+        "detect": true,
+        "delay": 34,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 3
+      },
+      {
+        "family": "abrupt_moderate",
+        "seed": 94009,
+        "detect": true,
+        "delay": 76,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 2
+      },
+      {
+        "family": "abrupt_moderate",
+        "seed": 94010,
+        "detect": true,
+        "delay": 117,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 1
+      },
+      {
+        "family": "abrupt_moderate",
+        "seed": 94011,
+        "detect": true,
+        "delay": 37,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 3
+      },
+      {
+        "family": "abrupt_moderate",
+        "seed": 94012,
+        "detect": true,
+        "delay": 77,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 4
+      },
+      {
+        "family": "abrupt_moderate",
+        "seed": 94013,
+        "detect": true,
+        "delay": 54,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 3
+      },
+      {
+        "family": "abrupt_moderate",
+        "seed": 94014,
+        "detect": true,
+        "delay": 44,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 1
+      },
+      {
+        "family": "abrupt_moderate",
+        "seed": 94015,
+        "detect": true,
+        "delay": 39,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 2
+      },
+      {
+        "family": "abrupt_moderate",
+        "seed": 94016,
+        "detect": true,
+        "delay": 27,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 4
+      },
+      {
+        "family": "abrupt_moderate",
+        "seed": 94017,
+        "detect": true,
+        "delay": 28,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 2
+      },
+      {
+        "family": "abrupt_moderate",
+        "seed": 94018,
+        "detect": true,
+        "delay": 27,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 2
+      },
+      {
+        "family": "abrupt_moderate",
+        "seed": 94019,
+        "detect": true,
+        "delay": 29,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 3
+      },
+      {
+        "family": "abrupt_moderate",
+        "seed": 94020,
+        "detect": true,
+        "delay": 22,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 3
+      },
+      {
+        "family": "abrupt_moderate",
+        "seed": 94021,
+        "detect": true,
+        "delay": 43,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 4
+      },
+      {
+        "family": "abrupt_moderate",
+        "seed": 94022,
+        "detect": true,
+        "delay": 58,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 2
+      },
+      {
+        "family": "abrupt_moderate",
+        "seed": 94023,
+        "detect": true,
+        "delay": 18,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 4
+      },
+      {
+        "family": "abrupt_moderate",
+        "seed": 94024,
+        "detect": true,
+        "delay": 38,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 3
+      },
+      {
+        "family": "abrupt_moderate",
+        "seed": 94025,
+        "detect": true,
+        "delay": 56,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 4
+      },
+      {
+        "family": "abrupt_moderate",
+        "seed": 94026,
+        "detect": true,
+        "delay": 78,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 3
+      },
+      {
+        "family": "abrupt_moderate",
+        "seed": 94027,
+        "detect": true,
+        "delay": 24,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 4
+      },
+      {
+        "family": "abrupt_moderate",
+        "seed": 94028,
+        "detect": true,
+        "delay": 52,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 1
+      },
+      {
+        "family": "abrupt_moderate",
+        "seed": 94029,
+        "detect": true,
+        "delay": 55,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 3
+      },
+      {
+        "family": "gradual",
+        "seed": 94000,
+        "detect": true,
+        "delay": 97,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 5
+      },
+      {
+        "family": "gradual",
+        "seed": 94001,
+        "detect": true,
+        "delay": 110,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 5
+      },
+      {
+        "family": "gradual",
+        "seed": 94002,
+        "detect": true,
+        "delay": 113,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 3
+      },
+      {
+        "family": "gradual",
+        "seed": 94003,
+        "detect": true,
+        "delay": 55,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 3
+      },
+      {
+        "family": "gradual",
+        "seed": 94004,
+        "detect": true,
+        "delay": 72,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 2
+      },
+      {
+        "family": "gradual",
+        "seed": 94005,
+        "detect": true,
+        "delay": 130,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 2
+      },
+      {
+        "family": "gradual",
+        "seed": 94006,
+        "detect": true,
+        "delay": 147,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 6
+      },
+      {
+        "family": "gradual",
+        "seed": 94007,
+        "detect": true,
+        "delay": 153,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 3
+      },
+      {
+        "family": "gradual",
+        "seed": 94008,
+        "detect": true,
+        "delay": 169,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 6
+      },
+      {
+        "family": "gradual",
+        "seed": 94009,
+        "detect": true,
+        "delay": 111,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 6
+      },
+      {
+        "family": "gradual",
+        "seed": 94010,
+        "detect": true,
+        "delay": 138,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 5
+      },
+      {
+        "family": "gradual",
+        "seed": 94011,
+        "detect": true,
+        "delay": 109,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 6
+      },
+      {
+        "family": "gradual",
+        "seed": 94012,
+        "detect": true,
+        "delay": 94,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 4
+      },
+      {
+        "family": "gradual",
+        "seed": 94013,
+        "detect": true,
+        "delay": 141,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 5
+      },
+      {
+        "family": "gradual",
+        "seed": 94014,
+        "detect": true,
+        "delay": 94,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 3
+      },
+      {
+        "family": "gradual",
+        "seed": 94015,
+        "detect": true,
+        "delay": 92,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 4
+      },
+      {
+        "family": "gradual",
+        "seed": 94016,
+        "detect": true,
+        "delay": 113,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 3
+      },
+      {
+        "family": "gradual",
+        "seed": 94017,
+        "detect": true,
+        "delay": 118,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 2
+      },
+      {
+        "family": "gradual",
+        "seed": 94018,
+        "detect": true,
+        "delay": 173,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 6
+      },
+      {
+        "family": "gradual",
+        "seed": 94019,
+        "detect": true,
+        "delay": 112,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 4
+      },
+      {
+        "family": "gradual",
+        "seed": 94020,
+        "detect": true,
+        "delay": 108,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 2
+      },
+      {
+        "family": "gradual",
+        "seed": 94021,
+        "detect": true,
+        "delay": 117,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 4
+      },
+      {
+        "family": "gradual",
+        "seed": 94022,
+        "detect": true,
+        "delay": 168,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 7
+      },
+      {
+        "family": "gradual",
+        "seed": 94023,
+        "detect": true,
+        "delay": 118,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 4
+      },
+      {
+        "family": "gradual",
+        "seed": 94024,
+        "detect": true,
+        "delay": 108,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 4
+      },
+      {
+        "family": "gradual",
+        "seed": 94025,
+        "detect": true,
+        "delay": 144,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 4
+      },
+      {
+        "family": "gradual",
+        "seed": 94026,
+        "detect": true,
+        "delay": 161,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 6
+      },
+      {
+        "family": "gradual",
+        "seed": 94027,
+        "detect": true,
+        "delay": 123,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 5
+      },
+      {
+        "family": "gradual",
+        "seed": 94028,
+        "detect": true,
+        "delay": 148,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 4
+      },
+      {
+        "family": "gradual",
+        "seed": 94029,
+        "detect": true,
+        "delay": 81,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 7
+      },
+      {
+        "family": "stable",
+        "seed": 94000,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "stable",
+        "seed": 94001,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "stable",
+        "seed": 94002,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "stable",
+        "seed": 94003,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "stable",
+        "seed": 94004,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "stable",
+        "seed": 94005,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "stable",
+        "seed": 94006,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "stable",
+        "seed": 94007,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "stable",
+        "seed": 94008,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "stable",
+        "seed": 94009,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "stable",
+        "seed": 94010,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "stable",
+        "seed": 94011,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "stable",
+        "seed": 94012,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "stable",
+        "seed": 94013,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "stable",
+        "seed": 94014,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "stable",
+        "seed": 94015,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "stable",
+        "seed": 94016,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "stable",
+        "seed": 94017,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "stable",
+        "seed": 94018,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "stable",
+        "seed": 94019,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "stable",
+        "seed": 94020,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "stable",
+        "seed": 94021,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "stable",
+        "seed": 94022,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "stable",
+        "seed": 94023,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "stable",
+        "seed": 94024,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "stable",
+        "seed": 94025,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "stable",
+        "seed": 94026,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "stable",
+        "seed": 94027,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "stable",
+        "seed": 94028,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "stable",
+        "seed": 94029,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "pulse",
+        "seed": 94000,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "pulse",
+        "seed": 94001,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "pulse",
+        "seed": 94002,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "pulse",
+        "seed": 94003,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "pulse",
+        "seed": 94004,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": true,
+        "total_alert_samples": 2
+      },
+      {
+        "family": "pulse",
+        "seed": 94005,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": true,
+        "total_alert_samples": 2
+      },
+      {
+        "family": "pulse",
+        "seed": 94006,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "pulse",
+        "seed": 94007,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "pulse",
+        "seed": 94008,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": true,
+        "total_alert_samples": 1
+      },
+      {
+        "family": "pulse",
+        "seed": 94009,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "pulse",
+        "seed": 94010,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "pulse",
+        "seed": 94011,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "pulse",
+        "seed": 94012,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "pulse",
+        "seed": 94013,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": true,
+        "total_alert_samples": 1
+      },
+      {
+        "family": "pulse",
+        "seed": 94014,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "pulse",
+        "seed": 94015,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "pulse",
+        "seed": 94016,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "pulse",
+        "seed": 94017,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": true,
+        "total_alert_samples": 1
+      },
+      {
+        "family": "pulse",
+        "seed": 94018,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": true,
+        "total_alert_samples": 2
+      },
+      {
+        "family": "pulse",
+        "seed": 94019,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "pulse",
+        "seed": 94020,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "pulse",
+        "seed": 94021,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "pulse",
+        "seed": 94022,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "pulse",
+        "seed": 94023,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": true,
+        "total_alert_samples": 2
+      },
+      {
+        "family": "pulse",
+        "seed": 94024,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "pulse",
+        "seed": 94025,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": true,
+        "total_alert_samples": 2
+      },
+      {
+        "family": "pulse",
+        "seed": 94026,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "pulse",
+        "seed": 94027,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "pulse",
+        "seed": 94028,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "pulse",
+        "seed": 94029,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": true,
+        "total_alert_samples": 4
+      },
+      {
+        "family": "improvement",
+        "seed": 94000,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "improvement",
+        "seed": 94001,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "improvement",
+        "seed": 94002,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "improvement",
+        "seed": 94003,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "improvement",
+        "seed": 94004,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "improvement",
+        "seed": 94005,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "improvement",
+        "seed": 94006,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "improvement",
+        "seed": 94007,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "improvement",
+        "seed": 94008,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "improvement",
+        "seed": 94009,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "improvement",
+        "seed": 94010,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "improvement",
+        "seed": 94011,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "improvement",
+        "seed": 94012,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "improvement",
+        "seed": 94013,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "improvement",
+        "seed": 94014,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "improvement",
+        "seed": 94015,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "improvement",
+        "seed": 94016,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "improvement",
+        "seed": 94017,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "improvement",
+        "seed": 94018,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "improvement",
+        "seed": 94019,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "improvement",
+        "seed": 94020,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "improvement",
+        "seed": 94021,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "improvement",
+        "seed": 94022,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "improvement",
+        "seed": 94023,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "improvement",
+        "seed": 94024,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "improvement",
+        "seed": 94025,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "improvement",
+        "seed": 94026,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "improvement",
+        "seed": 94027,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "improvement",
+        "seed": 94028,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      },
+      {
+        "family": "improvement",
+        "seed": 94029,
+        "detect": false,
+        "delay": null,
+        "pre": false,
+        "false": false,
+        "total_alert_samples": 0
+      }
+    ]
+  },
+  "gate": {
+    "recall_not_worse": true,
+    "false_alarms": true,
+    "pre_onset_alarms": true,
+    "delay_improvement_10pct": true,
+    "each_positive_family": true
+  },
+  "passed": true,
+  "promoted": false
+}

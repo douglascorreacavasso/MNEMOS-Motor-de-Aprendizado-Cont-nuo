@@ -1,0 +1,11 @@
+{
+ "scope":"controlled binary classification errors, no DB or real observations",
+ "series_length":480,"onset":160,"positive_families":["abrupt_strong","abrupt_moderate","gradual"],"negative_families":["stable","pulse","improvement"],
+ "dev_seeds":[6200,6211],"holdout_seeds":[94000,94029],
+ "baseline":{"window":50,"threshold":0.25,"direction":"increase_only"},
+ "candidate_grid":{"delta":[0.002,0.01,0.05,0.1],"minimum_effect":[0.10,0.15,0.20]},
+ "dev_selection":"min mean penalized delay under false series <= baseline false series + 1, pre-onset series <= baseline + 1, and recall >= baseline - 1; tie smaller delta then larger minimum effect. If no candidate satisfies, keep default .002/.15 and mark selection failed.",
+ "holdout_gate":{"recall_not_worse":true,"false_negative_series_not_more_than_baseline_plus_1":true,"pre_onset_series_not_more_than_baseline_plus_1":true,"mean_penalized_delay_at_most_ratio":0.90,"each_positive_family_detected_at_least_baseline_minus_1":true},
+ "miss_penalty":320,
+ "metric":"first degradation alert on/after onset minus onset, misses cost 320; false alarm = series with any alert before true onset (positive families) or at all (negative families). No promotion even if statistical gate passes."
+}

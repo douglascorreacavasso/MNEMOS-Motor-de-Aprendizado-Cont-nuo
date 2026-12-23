@@ -27,7 +27,12 @@ def server(engine,port=0):
             try:
                 size=int(self.headers.get('Content-Length','0'))
                 if not 0<size<=2_000_000: raise ValueError('Limite de 2 MB por solicitação')
-                d=json.loads(self.rfile.read(size)); a=d['action']; scope=tuple(identifier(d.get(k,v)) for k,v in [('project','DEMO'),('task','binary'),('schema','numeric-v1')]); project,task,schema=scope
+                d=json.loads(self.rfile.read(size)); a=d['action']
+                if a=='drift-artificial':
+                    if set(d)!={'action','request','experimental'} or size>20000: raise ValueError('Envelope artificial inválido')
+                    from .drift_artificial import analyze
+                    return self.send(200,{'result':analyze(d['request'],experimental=d['experimental'])})
+                scope=tuple(identifier(d.get(k,v)) for k,v in [('project','DEMO'),('task','binary'),('schema','numeric-v1')]); project,task,schema=scope
                 if a=='state':
                     s=engine.stats(); s['history']=[{**r,'metrics':json.loads(r['metrics'])} for r in s['history'] if (r['project'],r['task'],r['schema_id'])==scope]; s['drift']=engine.drift(*scope)
                     with engine.db() as c:

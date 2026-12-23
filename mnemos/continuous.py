@@ -91,8 +91,8 @@ class ContinuousEngine(Engine):
         with self.db() as c:
             active=self._active(c,scope)
             errors=[] if not active else [r[0] for r in c.execute('SELECT error FROM observations WHERE project=? AND task=? AND schema_id=? AND version=? AND error IS NOT NULL ORDER BY seq DESC LIMIT ?',(*scope,active['id'],2*window))][::-1]
-        if len(errors)<2*window: return {'status':'insufficient','n':len(errors),'method':'two-window-heuristic'}
-        a=statistics.mean(errors[:window]); b=statistics.mean(errors[window:]); return {'status':'alert' if b-a>=threshold else 'stable','n':len(errors),'old_error':a,'recent_error':b,'method':'two-window-heuristic'}
+        from .drift_artificial import two_window
+        return two_window(errors,window,threshold)
     def backup(self,destination):
         p=Path(destination)
         if p.exists(): raise FileExistsError(p)
