@@ -1,16 +1,17 @@
 [Setup]
 AppId=MNEMOS-Local-Studio
 AppName=MNEMOS Studio
-AppVersion=0.6.0
+AppVersion=0.7.0
 DefaultDirName={localappdata}\Programs\MNEMOS
 DefaultGroupName=MNEMOS
 PrivilegesRequired=lowest
 OutputDir=..\release
-OutputBaseFilename=MNEMOS-Setup-0.6.0
+OutputBaseFilename=MNEMOS-Setup-0.7.0
 SetupIconFile=..\assets\mnemos.ico
 Compression=lzma2
 SolidCompression=yes
-CloseApplications=yes
+CloseApplications=no
+RestartApplications=no
 UninstallDisplayIcon={app}\MNEMOS.exe
 [Files]
 Source: "..\dist\MNEMOS\*"; DestDir: "{app}"; Flags: recursesubdirs createallsubdirs ignoreversion

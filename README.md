@@ -1,4 +1,4 @@
-# MNEMOS — Motor de Aprendizado Contínuo | 0.6.0
+# MNEMOS — Motor de Aprendizado Contínuo | 0.7.0
 
 Infraestrutura local experimental de aprendizado incremental, memória, retenção e transferência de experiências para os programas do ecossistema.
 
@@ -32,3 +32,7 @@ O Studio usa servidor local 127.0.0.1, aberto no navegador; não é um serviço 
 - [Documentação consolidada](https://github.com/douglascorreacavasso/DOCUMENTA-O-BASE/tree/main/MNEMOS)
 
 Autor: Douglas Corrêa Cavasso. Licenciamento próprio e auditoria de dependências ainda a definir.
+
+
+### CAIN R24 (0.7)
+No Laboratório replay, os três métodos nativos são tentados primeiro. Se todos ficam abaixo do piso 0,70 simultâneo de retenção/recente, o CAIN pode propor novas combinações de reordenação e amostragem apenas da memória própria (sem transferência). Instale o opcional .[cain] e Node 22.15+. Veja docs/CAIN-R24.md. Nenhuma alteração automática do modelo ativo.

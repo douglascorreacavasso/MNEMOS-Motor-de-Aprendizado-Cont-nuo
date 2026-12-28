@@ -23,3 +23,6 @@ Schema enxuto adota mais rápido e evolui sem quebrar clientes.
 
 ---
 Plano mestre: `DOCUMENTA-O-BASE/PLANO-MELHORIAS-2026-12.md`
+
+## 28/12/2026 — candidato CAIN R24 0.7.0
+Replay nativo com fallback, receitas e MLP cold-start separados. Provas no documento CAIN-R24.md. Sem promoção automática e nenhuma instalação registrada alterada.

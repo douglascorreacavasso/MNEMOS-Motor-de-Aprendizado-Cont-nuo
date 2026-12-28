@@ -1,0 +1,99 @@
+{
+  "checks": [
+    "ordinary-strategies-exhausted",
+    "real-cain-new-recipe",
+    "real-holdout-gain",
+    "budget-no-increase",
+    "no-auto-promotion",
+    "real-cain-mlp-cold-start",
+    "host-byte-preserved",
+    "receipt-reuse",
+    "recipe-saved",
+    "graph-persisted",
+    "mlp-independent-no-training",
+    "sqlite-ok",
+    "ordinary-sufficient-no-cain",
+    "no-normal-memory",
+    "protected-scope-refused",
+    "source-scope-isolation",
+    "holdout-rejects-opposite-labels",
+    "negative-verified-neural-label",
+    "rejected-recipe-not-promoted-library",
+    "external-replay-memories-refused"
+  ],
+  "negative": {
+    "status": "recipe_rejected",
+    "route": "generated",
+    "recipe": [
+      "balanced-half",
+      "interleave-classes",
+      "one-pass",
+      "evaluate"
+    ],
+    "development_balanced": 1.0,
+    "retention_balanced": 0.0,
+    "recent_balanced": 0.0,
+    "baseline_retention_balanced": 0.5,
+    "baseline_recent_balanced": 0.5,
+    "promoted": false,
+    "update_budget": 80,
+    "updates": 40,
+    "cain_receipt": "731c539e6724ce2953703da7249f9b8b02ea45247d0cb889ea86e3ca333c23a1",
+    "scope": "one project; native model not modified",
+    "neural": {
+      "status": "cold_start",
+      "samples": 1,
+      "cycles": 1
+    }
+  },
+  "external": {
+    "status": "external_rows_excluded",
+    "promoted": false
+  },
+  "ordinary": {
+    "recent_only": {
+      "retention": 0.5,
+      "recent": 0.5,
+      "updates": 40
+    },
+    "all_history": {
+      "retention": 0.5,
+      "recent": 0.5,
+      "updates": 80
+    },
+    "sampled_replay": {
+      "retention": 0.5,
+      "recent": 0.5,
+      "updates": 50
+    }
+  },
+  "cain": {
+    "status": "recipe_validated",
+    "route": "generated",
+    "recipe": [
+      "balanced-half",
+      "interleave-classes",
+      "one-pass",
+      "evaluate"
+    ],
+    "development_balanced": 1.0,
+    "retention_balanced": 1.0,
+    "recent_balanced": 1.0,
+    "baseline_retention_balanced": 0.5,
+    "baseline_recent_balanced": 0.5,
+    "promoted": false,
+    "update_budget": 80,
+    "updates": 40,
+    "cain_receipt": "aa9570092fb947228207f8092c3a18bb3d97e3d9a7fa4db0a95013cea93f1239",
+    "scope": "one project; native model not modified",
+    "neural": {
+      "status": "cold_start",
+      "samples": 1,
+      "cycles": 1
+    }
+  },
+  "normal_case": {
+    "status": "native_sufficient",
+    "promoted": false
+  }
+}
