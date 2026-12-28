@@ -74,6 +74,15 @@ class ValidatedEngine(ReviewedEngine):
             self.log(c,'transfer_validation',{'scope':[src,dst,task,schema],'commit_requested':commit,**result})
             return result
 
+    def replay_lab(self,project,task,schema_id,backend='sgd-reference',size=50):
+        normal=super().replay_lab(project,task,schema_id,backend,size)
+        try:
+            from .cain_replay import fallback
+            normal['cain']=fallback(self,(project,task,schema_id),backend,normal)
+        except Exception as exc:
+            normal['cain']={'status':'unavailable','reason':type(exc).__name__,'promoted':False}
+        return normal
+
     def predict(self, project, task, schema_id, x):
         scope=tuple(map(identifier,(project,task,schema_id)))
         x=features(x)

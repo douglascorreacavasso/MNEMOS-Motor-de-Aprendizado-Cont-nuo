@@ -1,0 +1,31 @@
+{
+  "second": {
+    "status": "recipe_validated",
+    "route": "known",
+    "recipe": [
+      "balanced-half",
+      "interleave-classes",
+      "one-pass",
+      "evaluate"
+    ],
+    "development_balanced": 1.0,
+    "retention_balanced": 1.0,
+    "recent_balanced": 1.0,
+    "baseline_retention_balanced": 0.5,
+    "baseline_recent_balanced": 0.5,
+    "promoted": false,
+    "update_budget": 88,
+    "updates": 44,
+    "cain_receipt": "aa9570092fb947228207f8092c3a18bb3d97e3d9a7fa4db0a95013cea93f1239",
+    "scope": "one project; native model not modified",
+    "neural": {
+      "status": "cold_start",
+      "samples": 2,
+      "cycles": 2
+    }
+  },
+  "unchanged_initial_weights": true,
+  "no_trained_weights": true,
+  "receipts": 2,
+  "scope": "QA synthetic fixture only; exact prior external negative removed after backup"
+}

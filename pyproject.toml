@@ -3,16 +3,17 @@ requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 [project]
 name = "mnemos-local"
-version = "0.6.0"
+version = "0.7.0"
 requires-python = ">=3.10"
 dependencies = []
 [project.optional-dependencies]
 river = ["river"]
 sklearn = ["scikit-learn"]
 test = ["pytest"]
+cain = ["psutil>=5.9"]
 [project.scripts]
 mnemos = "mnemos.__main__:main"
 [tool.setuptools.packages.find]
 include = ["mnemos*"]
 [tool.setuptools.package-data]
-mnemos = ["web/*"]
+mnemos = ["web/*", "cain24/**/*", "cain24/*"]
